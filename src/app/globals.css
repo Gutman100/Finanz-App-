@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/* class-based dark mode for Tailwind v4 */
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-base: #f9fafb;
+  --bg-card: #ffffff;
+  --bg-sidebar: #111827;
+  --bg-sidebar-hover: #1f2937;
+  --bg-sidebar-active: #059669;
+  --text-primary: #111827;
+  --text-secondary: #6b7280;
+  --text-sidebar: #d1d5db;
+  --border: #f3f4f6;
+}
+
+.dark {
+  --bg-base: #0f172a;
+  --bg-card: #1e293b;
+  --bg-sidebar: #0a0f1e;
+  --bg-sidebar-hover: #1e293b;
+  --bg-sidebar-active: #059669;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-sidebar: #94a3b8;
+  --border: #334155;
+}
+
+body {
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-geist-sans), Arial, sans-serif;
+  transition: background 0.2s, color 0.2s;
+}
